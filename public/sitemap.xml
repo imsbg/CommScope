@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home (Attendance Search) -->
+  <url>
+    <loc>https://cmsc.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmsc.pages.dev/" />
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmsc.pages.dev/" />
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cmsc.pages.dev/" />
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Shift Calendar -->
+  <url>
+    <loc>https://cmsc.pages.dev/shift-calendar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/shift-calendar/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia/shift-calendar/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi/shift-calendar/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/shift-calendar/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/shift-calendar/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Daily Log -->
+  <url>
+    <loc>https://cmsc.pages.dev/daily-log/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/daily-log/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia/daily-log/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi/daily-log/" />
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/daily-log/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/daily-log/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Upcoming Public Holidays -->
+  <url>
+    <loc>https://cmsc.pages.dev/upcoming-public-holidays/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/upcoming-public-holidays/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia/upcoming-public-holidays/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi/upcoming-public-holidays/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/upcoming-public-holidays/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/upcoming-public-holidays/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Compare Roster -->
+  <url>
+    <loc>https://cmsc.pages.dev/compare-roster/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/compare-roster/" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia/compare-roster/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi/compare-roster/" />
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/compare-roster/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/compare-roster/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Attendance Status Code Reference -->
+  <url>
+    <loc>https://cmsc.pages.dev/Attendance-Status-Code-Reference</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cmsc.pages.dev/Attendance-Status-Code-Reference" />
+    <xhtml:link rel="alternate" hreflang="or" href="https://cmsc.pages.dev/odia/Attendance-Status-Code-Reference" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://cmsc.pages.dev/hindi/Attendance-Status-Code-Reference" />
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/Attendance-Status-Code-Reference</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/Attendance-Status-Code-Reference</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Privacy Policy & Terms of Use -->
+  <url>
+    <loc>https://cmsc.pages.dev/privacy-policy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/privacy-policy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/privacy-policy/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/terms/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/odia/terms/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cmsc.pages.dev/hindi/terms/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>
